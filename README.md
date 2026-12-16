@@ -1,11 +1,15 @@
-# АКУ1 · Адаптивная кисть удаления
+<h1 align="center">АКУ1 · Адаптивная кисть удаления</h1>
 
-Пылинка на пиджаке — **F1**. Сложный фон — **F2**. Пусть Photoshop решит сам — **F3**.
+<p align="center">Переключай режимы «Удаления» в Photoshop, пока курсор остаётся на фотографии.</p>
 
-Я сделал АКУ1, чтобы переключать режимы «Удаления» левой рукой, пока курсор остаётся на фотографии.
+![Бесплатно · АКУ1 работает локально · Windows · RU / EN](features.svg)
 
-[![Скачать АКУ1 для Windows](https://img.shields.io/badge/Скачать_АКУ1_1.0-Windows-F4C869?style=for-the-badge&labelColor=181818)](https://github.com/314AIbat/AKU1/releases/download/v1.0/AKU1-1.0-Windows.zip)
-[![Telegram](https://img.shields.io/badge/Telegram-314AIbat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=242424)](https://t.me/p_ai_bat)
+**АКУ1 работает на компьютере и не отправляет фотографии на сервер.** Само фото обрабатывает Photoshop. В режимах «С ИИ» и «Авто» он может использовать облако Adobe.
+
+<p align="center">
+  <a href="https://github.com/314AIbat/AKU1/releases/download/v1.0/AKU1-1.0-Windows.zip"><img src="https://img.shields.io/badge/Скачать_АКУ1_1.0-ZIP_·_3.1_MB-F4C869?style=for-the-badge&amp;labelColor=181818" alt="Скачать АКУ1 для Windows"></a>
+  <a href="https://t.me/p_ai_bat"><img src="https://img.shields.io/badge/Telegram-314AIbat-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white&amp;labelColor=242424" alt="Канал 314AIbat"></a>
+</p>
 
 ![Окно АКУ1 с выбором горячих клавиш](aku1.png)
 
@@ -41,6 +45,29 @@
 
 Интерфейс и инструкции доступны на русском и английском. Версий для macOS, браузера и телефона нет.
 
-[Сообщить о проблеме](https://github.com/314AIbat/AKU1/issues/new) · [Все версии](https://github.com/314AIbat/AKU1/releases) · [Угостить автора кофе](https://pay.cloudtips.ru/p/56e0a068)
+## Можно использовать в работе?
+
+Да, в том числе для платной ретуши. АКУ1 бесплатна. Делись ссылкой на [официальный выпуск](https://github.com/314AIbat/AKU1/releases/latest). Для продажи или распространения копий нужно моё разрешение. [Полные условия](LICENSE)
+
+<details>
+<summary><strong>Как собрать АКУ1 из исходников</strong></summary>
+
+[Исходный код и ресурсы](src) доступны для изучения и личных изменений. Это не лицензия MIT.
+
+Скачай [проект с исходниками](https://github.com/314AIbat/AKU1/archive/refs/heads/main.zip), распакуй и запусти <code>src\build.cmd</code> на 64-разрядной Windows с компилятором .NET Framework 4.x. Рядом появится <code>AKU1.exe</code>. Сторонние пакеты для сборки не нужны.
+
+Для обычной установки скачивай готовый ZIP из раздела Releases. Архивы Source code у первого тега v1.0 содержат только исходную страницу и скриншот. Код опубликован позднее в основной ветке.
+
+</details>
+
+## Обратная связь
+
+[Сообщить о проблеме](https://github.com/314AIbat/AKU1/issues/new) · [Все версии](https://github.com/314AIbat/AKU1/releases)
 
 Если что-то пошло не так, укажи версию Photoshop, язык интерфейса и масштаб Windows.
+
+---
+
+**☕ [Угостить автора кофе](https://pay.cloudtips.ru/p/56e0a068)**
+
+Если АКУ1 сэкономила тебе время, можешь угостить меня кофе. Вдруг за этой чашкой придумаю, какую ещё кнопку можно больше не нажимать.
